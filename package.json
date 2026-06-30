@@ -1,0 +1,16 @@
+{
+  "name": "magnus-billing-telegram-bot",
+  "version": "1.0.0",
+  "description": "Magnus Billing Autodialer Campaign Bot for Telegram",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": ["magnus", "billing", "autodialer", "telegram", "bot"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
